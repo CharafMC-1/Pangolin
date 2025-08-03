@@ -27,6 +27,9 @@
 
 #include <pangolin/display/opengl_render_state.h>
 #include <pangolin/gl/glinclude.h>
+#include <GL/glew.h>
+#include <GL/gl.h>
+#include <GL/glu.h>
 
 #include <stdexcept>
 

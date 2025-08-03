@@ -1,5 +1,6 @@
 #include <pangolin/log/packetstream.h>
 #include <stdexcept>
+#include <cstdint>
 
 namespace pangolin {
 
